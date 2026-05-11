@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.min.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i>+379 871-8371</span>
+                <span><i class="fa-solid fa-envelope"></i>rgarton@outlook.com</span>
+            </div>
+
+            <div class="location"><i class="fa-solid fa-location-dot"></i>8592 Fairground St. Tallahasse, Fl 32303</div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="logo"><i class="fa-solid fa-paw"></i>Pet Shop</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html" class="activ">Shop</a></li>
+                <li><a href="index3.html">About Us</a></li>
+                <li><a href="index4.html">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <input type="text" placeholder="Search products...">
+                <span class="icon"><i class="fa-solid fa-search"></i></span>
+                <span class="icon"><i class="fa-solid fa-heart"></i></span>
+                <span class="icon"><i class="fa-solid fa-shopping-cart"></i></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="sub-title">Pet Shop</p>
+                <h1>The friendly and <br> caring small pet store</h1>
+                <p class="description">At et vehicula sodales est proin turpis pellentesque
+                sinulla a aliquam amet rhoncus quisque eget sit.</p>
+            </div>
+
+            <div class="hero-image">
+                <img src="#" alt="Hero Pet">
+            </div>
+        </div>
+    </section>
+
+    <section class="Shop-by-pet">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by pet</h2>
+                <div class="slider-arrows">
+                    <span><</span>
+                    <span>></span>
+                </div>
+            </div>
+
+            <div class="pet-categories">
+                <div class="pet-item active-pet">
+                    <div class="circle"><img src="#" alt="cat"></div>
+                    <p>Cat</p>
+                </div>
+
+                <div class="pet-item">
+                    <div class="circle"><img src="#" alt="Hamester"></div>
+                    <p>Hamester</p>
+                </div>
+
+                <div class="pet-item">
+                    <div class="circle"><img src="#" alt="dog"></div>
+                    <p>Dog</p>
+                </div>
+
+                <div class="pet-item">
+                    <div class="circle"><img src="#" alt="parrot"></div>
+                    <p>Parrot</p>
+                </div>
+
+                <div class="pet-item">
+                    <div class="circle"><img src="#" alt="rabbit"></div>
+                    <p>Rabbet</p>
+                </div>
+
+                <div class="pet-item">
+                    <div class="circle"><img src="#" alt="turtle"></div>
+                    <p>Turtle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section class="main-shop container">
+        <aside class="sidebar">
+            <div class="filter-group">
+                <h3>Filter By Categories</h3>
+
+                <ul>
+                    <li><input type="checkbox">Furniture <span>21</span></li>
+                    <li><input type="checkbox">Bowls <span>28</span></li>
+                    <li><input type="checkbox">Clothing <span>12</span></li>
+                    <li><input type="checkbox">Food <span>80</span></li>
+                    <li><input type="checkbox">Toys <span>90</span></li>
+                    <li><input type="checkbox">Sale <span>24</span></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Filter by Price</h3>
+                <input type="range" class="price-range">
+                <p>Price: $9 - $399 <button class="apply-btn">Apply</button></p>
+            </div>
+        </aside>
+
+        <main class="products-grid">
+            <div class="grid-header">
+                <p>Showing 12-12 of 14 results</p>
+
+                <select>
+                    <option>Sort by latest</option>
+                </select>
+            </div>
+
+            <div class="products-container">
+                <div class="product-card">
+                    <div class="product-img"><img src="#" alt="Product"></div>
+                    <h4>Bowl</h4>
+                    <p class="price">$20.99</p>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img"><img src="#" alt="Product"></div>
+                    <h4>Toys</h4>
+                    <p class="price">$15.99</p>
+                </div>
+            </div>
+        </main>
+    </section> -->
+
+    <div class="container9">
+        <aside class="sidebar">
+            <section class="filter-group">
+                <h3>Filter by Categories</h3>
+
+                <ul>
+                    <li><label><input type="checkbox">Furniture</label><span>21</span></li>
+                    <li><label><input type="checkbox">Bowls</label><span>28</span></li>
+                    <li><label><input type="checkbox">Clothing</label><span>12</span></li>
+                    <li><label><input type="checkbox">Food</label><span>80</span></li>
+                    <li><label><input type="checkbox">Toys</label><span>90</span></li>
+                    <li><label><input type="checkbox">Sale</label><span>24</span></li>
+                </ul>
+            </section>
+
+            <section class="filter-group">
+                <h3>Filter by price</h3>
+                <div class="price-slider">
+                    <div class="slider-track"></div>
+                    <div class="slider-handle left"></div>
+                    <div class="slider-handle right"></div>
+                </div>
+
+                <div class="price-label">
+                    <span>Price: $9 - $399</span>
+                    <button class="apply-btn">Apply</button>
+                </div>
+            </section>
+
+            <section class="filter-group">
+                <h3>Filter bu brands</h3>
+
+                <ul>
+                    <li><label><input type="checkbox">Natural food</label><span>28</span></li>
+                    <li><label><input type="checkbox">Pet care</label><span>18</span></li>
+                    <li><label><input type="checkbox">Dogs friend</label><span>16</span></li>
+                    <li><label><input type="checkbox">Pet food</label><span>40</span></li>
+                    <li><label><input type="checkbox">Favorite Pet</label><span>28</span></li>
+                    <li><label><input type="checkbox">Green line</label><span>18</span></li>
+                </ul>
+            </section>
+
+            <section class="filter-group">
+                <h3>Filter by tags</h3>
+
+                <div class="tags-container">
+                    <span class="tag">Dog Food</span>
+                    <span class="tag">Cat food</span>
+                    <span class="tag">Natural</span>
+                    <span class="tag">Parrot</span>
+                    <span class="tag">Small dog</span>
+                    <span class="tag">Cat</span>
+                </div>
+            </section>
+
+            <section class="popular-products">
+                <h3>Popular products</h3>
+
+                <div class="mini-product">
+                    <img src="#" alt="product">
+
+                    <div>
+                        <h4>Premium Dog Food</h4>
+                        <p>$99</p>
+                    </div>
+                </div>
+
+                <div class="mini-product">
+                    <img src="#" alt="product">
+
+                    <div>
+                        <h4>Premium Cat Food</h4>
+                        <p>$220</p>
+                    </div>
+                </div>
+
+                <div class="mini-product">
+                    <img src="#" alt="product">
+
+                    <div>
+                        <h4>Cat Bed</h4>
+                        <p>$50</p>
+                    </div>
+                </div>
+            </section>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <span>Showing 12-12 of 14 results</span>
+
+                <select class="sort-select">
+                    <option>Sort by latest</option>
+                </select>
+            </header>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="image-wrapper">
+                        <img src="#" alt="pet carrier">
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h4>Pet Carrier</h4>
+
+                            <span class="price">$29.99</span>
+                        </div>
+
+                        <button class="wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-wrapper">
+                        <img src="#" alt="cat bowl">
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h4>Cat Bowl</h4>
+                            <span class="price">$19.99</span>
+                        </div>
+
+                        <button class="wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="image-wrapper">
+                        <img src="#" alt="premium cat food">
+                    </div>
+
+                    <div class="product-info">
+                        <div>
+                            <h4>Premium Cat Food</h4>
+                        </div>
+                        <span class="price">$20.99</span>
+                    </div>
+
+                    <button class="wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-wrapper">
+                    <img src="#" alt="dog bowl">
+                </div>
+
+                <div class="product-info">
+                    <div>
+                        <h4>Dog Bowl</h4>
+
+                        <span>$4.99</span>
+                    </div>
+
+                    <button class="wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="image-wrapper">
+                    <img src="#" alt="Cat Bed">
+                </div>
+
+                <div class="product-info">
+                    <div>
+                        <h4>Cat Bed</h4>
+
+                        <span class="price">$49.99</span>
+                    </div>
+
+                    <button class="wishlist-btn"><i class="fa-solid fa-heart"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="pagination-container">
+        <div class="pages">
+            <span class="page-num active">1</span>
+            <span class="page-num">2</span>
+        </div>
+
+        <button class="next-btn">Next</button>
+    </div>
+
+    <div class="banners-grid">
+        <div class="banner">
+            <img src="#" alt="banner">
+        </div>
+
+        <div class="banner">
+            <img src="#" alt="banner">
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-column brand-col">
+                <div class="logo">
+                    <i class="fa-solid fa-paw"></i>
+                    <span class="logo-text">Pet Shop</span>
+                </div>
+
+                <p class="description">Sed viverra eget fames sit varius . pellentesque mattis 
+                libero viverra dictums. ornare sed justo convallis vitae.</p>
+                <div class="social-links">
+                <p><i class="fab fa-facebook"></i></p>
+                <p><i class="fab fa-instagram"></i></p>
+                <p><i class="fab fa-x-twitter"></i></p>
+                <p><i class="fab fa-youtube"></i></p>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Useful Links</h4>
+
+                <ul>
+                    <li><a href="#">New Products</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Discount</a></li>
+                    <li><a href="#">F.A.Q</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Customer Service</h4>
+
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Order Tracking</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Store</h4>
+                <p>8592 Fairground St. Tallahasse, Fl 32303</p>
+                <p>+775 378-5348</p>
+                <p>rgarton@outlook.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright Pet Shop 2024. Design by Figma.guru</p>
+
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-amex"></i>
+                <i class="fab fa-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
